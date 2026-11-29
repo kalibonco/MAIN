@@ -1,0 +1,8 @@
+name = "main"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Automatic na i-attach ang custom domain kapag nag-deploy
+routes = [
+  { pattern = "kalibonco.qzz.io", custom_domain = true }
+]
